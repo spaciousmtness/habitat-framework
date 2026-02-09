@@ -1,0 +1,15 @@
+{
+  "owner": "your-name",
+  "cognitive": ["intents", "knowledge", "artifacts"],
+  "workspaces": [
+    {
+      "name": "work",
+      "purpose": "Professional projects and materials",
+      "sensitivity": "private",
+      "agent_permissions": "read",
+      "subfolders": ["current", "reference"]
+    }
+  ],
+  "include_inbox": true,
+  "include_archive": true
+}

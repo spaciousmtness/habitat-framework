@@ -1,0 +1,41 @@
+{
+  "owner": "your-name",
+  "cognitive": ["intents", "knowledge", "skills", "agents", "workflows", "artifacts"],
+  "workspaces": [
+    {
+      "name": "work",
+      "purpose": "Professional projects and deliverables",
+      "status": "active",
+      "sensitivity": "private",
+      "agent_permissions": "suggest",
+      "tags": ["work", "professional"],
+      "description": "Where professional work happens.",
+      "what_lives_here": "Active projects, reference materials, and deliverables.",
+      "subfolders": ["projects", "reference", "deliverables"]
+    },
+    {
+      "name": "creative",
+      "purpose": "Creative projects, writing, and explorations",
+      "status": "active",
+      "sensitivity": "private",
+      "agent_permissions": "read",
+      "tags": ["creative", "art", "writing"],
+      "description": "Where creative work lives — writing, art, experiments.",
+      "what_lives_here": "Essays, visual projects, creative experiments, and explorations.",
+      "subfolders": ["writing", "visual", "experiments"]
+    },
+    {
+      "name": "personal",
+      "purpose": "Life admin, health, finances, and personal matters",
+      "status": "active",
+      "sensitivity": "private",
+      "agent_permissions": "read",
+      "tags": ["personal", "life"],
+      "description": "The personal domain — health, finances, and life logistics.",
+      "what_lives_here": "Health records, financial documents, and life planning.",
+      "subfolders": ["health", "finances", "planning"]
+    }
+  ],
+  "include_inbox": true,
+  "include_archive": true
+}

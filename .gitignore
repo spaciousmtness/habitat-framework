@@ -1,0 +1,13 @@
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Sensitive files
+*.env
+*.key
+*.pem
+*.credential*
+*.secret*
+
+# Pulse reports (generated, not source)
+PULSE.md
